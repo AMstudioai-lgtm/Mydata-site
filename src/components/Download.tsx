@@ -10,7 +10,7 @@ const STEPS = [
         Un seul fichier, servi par les &nbsp;
         <a
           href={RELEASES_URL}
-          className="text-accent underline decoration-line underline-offset-4 transition-colors hover:text-white"
+          className="text-accent underline decoration-ink3 underline-offset-4 transition-colors hover:text-ink"
         >
           Versions GitHub
         </a>
@@ -43,9 +43,13 @@ const STEPS = [
 
 export default function Download() {
   return (
-    <section id="installation" aria-label="Téléchargement" className="border-b border-line">
+    <section
+      id="installation"
+      aria-label="Téléchargement"
+      className="bg-void"
+    >
       <div className="mx-auto max-w-7xl px-4 py-16 md:px-8 md:py-24">
-        <h2 className="max-w-2xl text-3xl font-bold tracking-tighter md:text-5xl">
+        <h2 className="max-w-2xl text-3xl font-bold tracking-tighter text-ink md:text-5xl">
           Installez Mydata en une minute.
         </h2>
 
@@ -53,20 +57,24 @@ export default function Download() {
           <Reveal>
             <a
               href={RELEASES_URL}
-              className="inline-block bg-accent px-8 py-4 text-base font-bold text-white transition-colors hover:bg-sel active:translate-y-px"
+              className="inline-block rounded-none bg-accent px-8 py-4 text-base font-bold text-void transition-opacity hover:opacity-90 active:translate-y-px"
             >
               Télécharger la dernière version
             </a>
           </Reveal>
         </div>
 
-        <ol className="mt-12 grid grid-cols-1 gap-px border border-line bg-line md:grid-cols-3">
+        <ol className="mt-12 grid grid-cols-1 gap-3 md:grid-cols-3">
           {STEPS.map((s, i) => (
-            <li key={s.n} className="bg-panel">
+            <li key={s.n} className="rounded-none bg-panel">
               <Reveal index={i}>
                 <article className="h-full p-6 md:p-8">
-                  <span className="font-mono text-sm font-bold text-accent">{s.n}</span>
-                  <h3 className="mt-3 text-lg font-bold tracking-tight">{s.title}</h3>
+                  <span className="font-mono text-sm font-bold tabular-nums text-accent">
+                    {s.n}
+                  </span>
+                  <h3 className="mt-3 text-lg font-bold tracking-tight text-ink">
+                    {s.title}
+                  </h3>
                   <p className="mt-2 max-w-[48ch] text-sm leading-relaxed text-ink2">
                     {s.body}
                   </p>

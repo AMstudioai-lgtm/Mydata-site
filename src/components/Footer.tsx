@@ -2,7 +2,7 @@ import { RELEASES_URL, REPO_URL } from "@/lib/links";
 
 export default function Footer() {
   return (
-    <footer className="bg-panel">
+    <footer className="bg-void">
       <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-8 text-sm text-ink2 md:flex-row md:items-center md:justify-between md:px-8">
         <p className="font-bold text-ink">Mydata</p>
         <nav aria-label="Pied de page" className="flex flex-wrap gap-x-6 gap-y-2">
