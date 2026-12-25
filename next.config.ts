@@ -1,8 +1,15 @@
 import type { NextConfig } from "next";
 
+// Déploiement GitHub Pages : https://amstudioai-lgtm.github.io/Mydata-site/
+const basePath = "/Mydata-site";
+
 const nextConfig: NextConfig = {
-  output: "standalone",
+  // Site 100% statique : next build exporte du HTML dans out/
+  output: "export",
+  basePath,
+  // Émet des dossiers index.html (comportement attendu par GitHub Pages)
   trailingSlash: true,
+  // Le loader d'images par défaut exige un serveur Node → images servies telles quelles
   images: { unoptimized: true },
   // cacheComponents/PPR incompatible avec export statique et route-segment-config → désactivés
   turbopack: {
@@ -12,20 +19,6 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
-  },
-  async redirects() {
-    return [
-      {
-        source: "/Mydata-site",
-        destination: "/",
-        permanent: false,
-      },
-      {
-        source: "/Mydata-site/:path*",
-        destination: "/:path*",
-        permanent: false,
-      },
-    ];
   },
 };
 
