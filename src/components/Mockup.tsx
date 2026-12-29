@@ -12,6 +12,7 @@ import {
   ChevronRight,
   ChevronUp,
   Columns3,
+  Diamond,
   FileText,
   Menu,
   MoreVertical,
@@ -525,7 +526,14 @@ export default function Mockup() {
       </div>
 
       {/* Liens bas de menu */}
-      <div className="mt-auto space-y-1 px-3 pt-2">
+      <div className="mt-2 space-y-1 px-3">
+        <button
+          type="button"
+          className="flex w-full items-center gap-2.5 rounded-[12px] px-3 py-2 text-[14px] font-medium text-[#EAEFF1] transition-colors hover:bg-[#3C464C]/50"
+        >
+          <Diamond className="h-[18px] w-[18px] text-[#A0ABB1]" />
+          <span>agent</span>
+        </button>
         <button
           type="button"
           className="flex w-full items-center gap-2.5 rounded-[12px] px-3 py-2 text-[14px] font-medium text-[#EAEFF1] transition-colors hover:bg-[#3C464C]/50"

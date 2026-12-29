@@ -17,31 +17,33 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Mydata — Bases de données locales sur Android",
+  title: "Mydata — Bases de données locales (Android & Web)",
   description:
-    "Mydata crée des tableaux personnalisés sur votre téléphone Android. Fonctionne sans internet, vos données restent sur votre appareil.",
+    "Mydata crée des tableaux personnalisés qui fonctionnent sans internet. Application Android disponible, version web en cours de développement (bientôt disponible) avec sauvegarde ZIP et agent d'analyse.",
   keywords: [
     "Mydata",
-    "base de données Android",
+    "base de données locale",
     "tableaux personnalisés",
     "application hors-ligne",
     "offline-first",
+    "Android",
+    "application web",
     "APK Android",
   ],
   authors: [{ name: "Mydata" }],
   openGraph: {
-    title: "Mydata — Bases de données locales sur Android",
+    title: "Mydata — Bases de données locales (Android & Web)",
     description:
-      "Des tableaux personnalisés qui fonctionnent sans internet. Vos données restent sur votre appareil.",
+      "Des tableaux personnalisés qui fonctionnent sans internet. Android disponible, application web en cours de développement et bientôt disponible.",
     type: "website",
     locale: "fr_FR",
     images: [{ url: OG_LOGO_URL, width: 512, height: 512, alt: "Logo Mydata" }],
   },
   twitter: {
     card: "summary",
-    title: "Mydata — Bases de données locales sur Android",
+    title: "Mydata — Bases de données locales (Android & Web)",
     description:
-      "Des tableaux personnalisés qui fonctionnent sans internet. Vos données restent sur votre appareil.",
+      "Des tableaux personnalisés qui fonctionnent sans internet. Android disponible, application web en cours de développement et bientôt disponible.",
     images: [OG_LOGO_URL],
   },
   robots: { index: true, follow: true },

@@ -1,6 +1,10 @@
 const QA: Array<[string, string]> = [
   [
-    "L'APK est-il sûr ?",
+    "L'application web est-elle déjà disponible ?",
+    "Pas encore. Elle est actuellement en cours de développement et sera bientôt disponible sur GitHub Pages. Elle proposera le stockage local hors-ligne dans le navigateur, l'export/import ZIP compatible avec Android, la synchronisation optionnelle et un agent d'analyse IA.",
+  ],
+  [
+    "L'APK Android est-il sûr ?",
     "L'application est signée et distribuée uniquement via la page Releases officielle du dépôt GitHub. Le code source est public.",
   ],
   [
@@ -9,15 +13,19 @@ const QA: Array<[string, string]> = [
   ],
   [
     "Mes données partent-elles sur internet ?",
-    "Non, tant que vous ne créez pas de compte. La synchronisation est optionnelle et ne s'active qu'en vous connectant. Déconnecté, vous ne voyez que ce qui n'a jamais été rattaché à un compte.",
+    "Non, tant que vous ne vous connectez pas avec Google. La synchronisation est optionnelle et l'agent d'analyse IA n'est accessible que connecté. En mode hors-ligne, tout reste strictement local.",
+  ],
+  [
+    "Comment sauvegarder mes photos et mes tables ?",
+    "La synchronisation cloud sauvegarde vos tables, colonnes et lignes entre vos appareils. Pour une copie complète incluant vos photos locales (ou pour passer entre Android et le web), utilisez l'export/import ZIP dans les Paramètres.",
   ],
   [
     "Une version iPhone ?",
-    "Pas pour le moment. Mydata est disponible sur Android, en APK téléchargeable directement.",
+    "Pas d'application native iOS pour le moment. L'application Android est disponible en APK, et la version web bientôt disponible fonctionnera depuis un navigateur.",
   ],
   [
-    "Et si je désinstalle l'application ?",
-    "La base locale est effacée. Connectez-vous et synchronisez d'abord pour pouvoir tout récupérer, images comprises, sur l'appareil suivant.",
+    "Et si je désinstalle l'application ou efface les données du navigateur ?",
+    "Les données locales sont effacées. Exportez une sauvegarde ZIP ou synchronisez votre compte au préalable pour pouvoir restaurer vos bases de données.",
   ],
 ];
 

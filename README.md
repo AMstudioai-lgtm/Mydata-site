@@ -1,7 +1,7 @@
 # Mydata-site — vitrine
 
 Site vitrine statique de [Mydata](https://github.com/AMstudioai-lgtm/Mydata),
-application Android de bases de données locales 100 % hors-ligne.
+application de bases de données locales 100 % hors-ligne (Android disponible, version web en cours de développement).
 
 **En ligne : https://amstudioai-lgtm.github.io/Mydata-site/**
 
