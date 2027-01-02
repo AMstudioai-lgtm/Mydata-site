@@ -1,9 +1,9 @@
 import Reveal from "@/lib/Reveal";
 
 const POINTS = [
-  "Créez un compte depuis les paramètres de l'application.",
-  "Appuyez sur « Synchroniser maintenant » pour envoyer vos tables en ligne.",
-  "Reconnectez-vous sur un autre appareil pour tout récupérer, images comprises.",
+  "Connectez-vous avec votre compte Google depuis les paramètres (optionnel).",
+  "Lancez « Synchroniser maintenant » ou activez la synchronisation automatique depuis la barre du haut.",
+  "Retrouvez vos tables, colonnes et lignes sur vos autres appareils ; les photos restent locales et sont incluses dans l'export ZIP.",
 ];
 
 export default function Sync() {
@@ -22,8 +22,9 @@ export default function Sync() {
           </Reveal>
           <p className="mt-4 max-w-[60ch] text-base leading-relaxed text-ink2">
             La synchronisation n&apos;envoie que les modifications. En cas de
-            conflit, la version la plus récente gagne. Chaque compte reste
-            isolé des autres.
+            conflit, la version la plus récente gagne (Last Write Wins). Chaque
+            compte reste strictement isolé des autres, et l&apos;export ZIP
+            assure une sauvegarde complète avec vos images.
           </p>
         </div>
         <ol className="space-y-2 md:col-span-5">

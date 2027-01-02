@@ -3,18 +3,18 @@ import Reveal from "@/lib/Reveal";
 const STEPS = [
   {
     n: "01",
-    title: "Créez une table",
-    body: "Menu latéral, bouton +, ou « Créer une database » depuis l'accueil.",
+    title: "Créez une database",
+    body: "Menu latéral, bouton +, ou « Créer une database » depuis l'écran vide.",
   },
   {
     n: "02",
-    title: "Ajoutez des colonnes",
-    body: "Nom, type, options pour les sélections. Le modèle standard donne un départ immédiat.",
+    title: "Définissez vos colonnes",
+    body: "Texte, nombre (libre, $, %), date ou sélection colorée. Réorganisez-les ou triez-les à tout moment.",
   },
   {
     n: "03",
-    title: "Remplissez",
-    body: "Bouton « + Ligne », saisie au clavier, sélecteur de date, listes de choix.",
+    title: "Remplissez et explorez",
+    body: "Bouton « + Ligne », sélecteur de date, recherche plein-texte et fiches détaillées avec images et notes.",
   },
 ];
 

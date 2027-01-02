@@ -85,12 +85,35 @@ export default function Download() {
         </ol>
 
         <p className="mt-6 max-w-[65ch] text-xs leading-relaxed text-ink3">
-          La désinstallation complète efface les données locales : connectez-vous
-          et synchronisez avant toute réinstallation. Si vous veniez de la 1.1.1
-          ou plus ancienne, une unique désinstallation est nécessaire (la clé de
-          signature a changé), puis les mises à jour suivantes s&apos;enchaînent
-          normalement.
+          La désinstallation complète efface les données locales : exportez un
+          ZIP ou synchronisez votre compte avant toute réinstallation. Si vous
+          veniez de la 1.1.1 ou plus ancienne, une unique désinstallation est
+          nécessaire (la clé de signature a changé), puis les mises à jour
+          suivantes s&apos;enchaînent normalement.
         </p>
+
+        <Reveal className="mt-10 rounded-none bg-panel p-6 md:p-8">
+          <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+            <div>
+              <p className="font-mono text-[11px] uppercase tracking-wider text-ink3">
+                Bientôt disponible
+              </p>
+              <h3 className="mt-1.5 text-xl font-bold tracking-tight text-ink">
+                Application web Mydata
+              </h3>
+              <p className="mt-2 max-w-[62ch] text-sm leading-relaxed text-ink2">
+                La version web est en cours de développement et sera bientôt
+                déployée sur GitHub Pages. Elle réunit les tableaux hors-ligne
+                dans le navigateur, l&apos;export/import ZIP compatible avec
+                Android, la synchronisation cloud optionnelle et un agent
+                d&apos;analyse IA de vos databases.
+              </p>
+            </div>
+            <span className="inline-flex shrink-0 items-center self-start rounded-none bg-surface px-4 py-2.5 font-mono text-xs font-medium text-ink2 md:self-center">
+              En cours de développement
+            </span>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

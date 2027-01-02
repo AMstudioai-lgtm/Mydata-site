@@ -4,12 +4,12 @@ const CLAIMS = [
     d: "Pas d'analytique, pas de publicité, pas de pixels. Ce site ne pose aucun cookie.",
   },
   {
-    t: "Sans compte",
-    d: "L'application fonctionne entièrement en local. Le compte ne sert qu'à synchroniser.",
+    t: "Sans compte obligatoire",
+    d: "La création et la gestion de vos tables fonctionnent entièrement en local. La connexion Google sert uniquement à synchroniser et à utiliser l'agent d'analyse.",
   },
   {
-    t: "Sync par consentement",
-    d: "Vous décidez. Créez un compte et appuyez sur « Synchroniser maintenant » pour envoyer vos données.",
+    t: "Données isolées par compte",
+    d: "Chaque compte retrouve uniquement ses propres données. Vous gardez le contrôle avec l'export ZIP et la synchronisation à la demande ou automatique.",
   },
 ];
 
